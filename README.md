@@ -1,10 +1,12 @@
 # M U L U K E N   M E N B E R U
 
-### Software Engineer · Full-Stack Developer · Cloud & AI Enthusiast
+### Software Engineer · Full-Stack Developer · Cloud & AI
 
 <p align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=1000&color=58A6FF&width=600&lines=Building+software+that+solves+real+problems.;From+frontend+to+cloud+infrastructure.;Exploring+the+intersection+of+AI+%26+engineering." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=1000&color=58A6FF&width=650&lines=I+make+complicated+things+boringly+reliable.;Building+software+that+solves+real+problems.;From+frontend+to+cloud+infrastructure." alt="Typing SVG" />
 </p>
+
+> **"I make complicated things boringly reliable."**
 
 ---
 
@@ -31,7 +33,6 @@ I enjoy understanding how things work, solving difficult engineering problems, a
 ![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=F7DF1E)
 ![TypeScript](https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=3178C6)
 ![Python](https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=3776AB)
-![Haskell](https://img.shields.io/badge/Haskell-161B22?style=flat-square&logo=haskell&logoColor=5D4F85)
 
 **Frontend & Mobile**
 
@@ -78,7 +79,7 @@ I enjoy understanding how things work, solving difficult engineering problems, a
 ---
 
 <p align="center">
-  <i>"Stay curious. Build things. Understand the why."</i>
+  <i>Stay curious. Build things. Understand the why.</i>
   <br/><br/>
   <img src="https://komarev.com/ghpvc/?username=mulukenmenberu&style=flat-square&color=161B22&label=PROFILE+VIEWS" />
 </p>
