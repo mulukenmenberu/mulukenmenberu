@@ -22,7 +22,7 @@ I enjoy understanding how things work, solving difficult engineering problems, a
 - AI engineering, agents & open-source models
 - Cloud architecture and distributed systems
 - Full-stack application development
-- Developer productivity and automation
+- Workflow automation and intelligent systems
 
 ---
 
@@ -52,16 +52,35 @@ I enjoy understanding how things work, solving difficult engineering problems, a
 
 ---
 
-### `03 / GITHUB ACTIVITY`
+### `03 / CURRENTLY BUILDING`
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=mulukenmenberu&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=mulukenmenberu&theme=github-dark-blue&hide_border=true" />
-</p>
-
-<p align="center">
-  <img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mulukenmenberu&layout=compact&theme=github_dark&hide_border=true" />
-</p>
+<table>
+  <tr>
+    <td>
+      <h3>InvoiceIndex</h3>
+      <strong>AI-Powered Invoice Intelligence & Content-Based Search</strong>
+      <br/><br/>
+      Turning piles of invoices into searchable, structured business intelligence.
+      <br/><br/>
+      An AWS serverless application that processes uploaded invoices, extracts structured invoice data and line items using Amazon Bedrock, and makes invoice content searchable — including individual words, line items and tax breakdowns.
+      <br/><br/>
+      <strong>THE ARCHITECTURE</strong>
+      <br/><br/>
+      <code>Invoice Upload → S3 → AI Extraction → Structured Data → Search</code>
+      <br/><br/>
+      <strong>BUILT WITH</strong>
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=3776AB" />
+      <img src="https://img.shields.io/badge/Amazon_Bedrock-161B22?style=flat-square&logo=amazonaws&logoColor=FF9900" />
+      <img src="https://img.shields.io/badge/Amazon_S3-161B22?style=flat-square&logo=amazons3&logoColor=569A31" />
+      <img src="https://img.shields.io/badge/API_Gateway-161B22?style=flat-square&logo=amazonaws&logoColor=FF9900" />
+      <br/><br/>
+      <a href="https://github.com/mulukenmenberu/InvoiceIndex-AI-Powered-Invoice-Intelligence-Tool">
+        <strong>EXPLORE THE PROJECT →</strong>
+      </a>
+    </td>
+  </tr>
+</table>
 
 ---
 
